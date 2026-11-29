@@ -12,6 +12,7 @@
   <url><loc>https://mago.carthage.software/main/en/extensions/analyzer/properties-and-initialization</loc></url>
   <url><loc>https://mago.carthage.software/main/en/extensions/analyzer/return-types-and-callable-signatures</loc></url>
   <url><loc>https://mago.carthage.software/main/en/extensions/analyzer/targeted-analysis-hooks</loc></url>
+  <url><loc>https://mago.carthage.software/main/en/extensions/analyzer/throw-type-providers</loc></url>
   <url><loc>https://mago.carthage.software/main/en/extensions/analyzer/types-and-comparisons</loc></url>
   <url><loc>https://mago.carthage.software/main/en/extensions/architecture</loc></url>
   <url><loc>https://mago.carthage.software/main/en/extensions/configuration</loc></url>
@@ -43,6 +44,7 @@
   <url><loc>https://mago.carthage.software/main/en/guide/upgrading</loc></url>
   <url><loc>https://mago.carthage.software/main/en/playground</loc></url>
   <url><loc>https://mago.carthage.software/main/en/recipes/docker</loc></url>
+  <url><loc>https://mago.carthage.software/main/en/recipes/drupal</loc></url>
   <url><loc>https://mago.carthage.software/main/en/recipes/github-actions</loc></url>
   <url><loc>https://mago.carthage.software/main/en/recipes/helix</loc></url>
   <url><loc>https://mago.carthage.software/main/en/recipes/pre-commit-hooks</loc></url>
@@ -55,6 +57,7 @@
   <url><loc>https://mago.carthage.software/main/en/tools/formatter/configuration-reference</loc></url>
   <url><loc>https://mago.carthage.software/main/en/tools/formatter/format-ignore</loc></url>
   <url><loc>https://mago.carthage.software/main/en/tools/formatter/overview</loc></url>
+  <url><loc>https://mago.carthage.software/main/en/tools/formatter/twig</loc></url>
   <url><loc>https://mago.carthage.software/main/en/tools/formatter/usage</loc></url>
   <url><loc>https://mago.carthage.software/main/en/tools/guard/command-reference</loc></url>
   <url><loc>https://mago.carthage.software/main/en/tools/guard/configuration-reference</loc></url>
@@ -67,6 +70,8 @@
   <url><loc>https://mago.carthage.software/main/en/tools/linter/rules</loc></url>
   <url><loc>https://mago.carthage.software/main/en/tools/linter/usage</loc></url>
   <url><loc>https://mago.carthage.software/main/en/tools/overview</loc></url>
+  <url><loc>https://mago.carthage.software/main/en/tools/twig-linter</loc></url>
+  <url><loc>https://mago.carthage.software/main/en/tools/twig-linter/rules</loc></url>
   <url><loc>https://mago.carthage.software/main/fr/</loc></url>
   <url><loc>https://mago.carthage.software/main/fr/benchmarks</loc></url>
   <url><loc>https://mago.carthage.software/main/fr/contributing</loc></url>
@@ -86,6 +91,7 @@
   <url><loc>https://mago.carthage.software/main/fr/guide/upgrading</loc></url>
   <url><loc>https://mago.carthage.software/main/fr/playground</loc></url>
   <url><loc>https://mago.carthage.software/main/fr/recipes/docker</loc></url>
+  <url><loc>https://mago.carthage.software/main/fr/recipes/drupal</loc></url>
   <url><loc>https://mago.carthage.software/main/fr/recipes/github-actions</loc></url>
   <url><loc>https://mago.carthage.software/main/fr/recipes/helix</loc></url>
   <url><loc>https://mago.carthage.software/main/fr/recipes/pre-commit-hooks</loc></url>
@@ -98,6 +104,7 @@
   <url><loc>https://mago.carthage.software/main/fr/tools/formatter/configuration-reference</loc></url>
   <url><loc>https://mago.carthage.software/main/fr/tools/formatter/format-ignore</loc></url>
   <url><loc>https://mago.carthage.software/main/fr/tools/formatter/overview</loc></url>
+  <url><loc>https://mago.carthage.software/main/fr/tools/formatter/twig</loc></url>
   <url><loc>https://mago.carthage.software/main/fr/tools/formatter/usage</loc></url>
   <url><loc>https://mago.carthage.software/main/fr/tools/guard/command-reference</loc></url>
   <url><loc>https://mago.carthage.software/main/fr/tools/guard/configuration-reference</loc></url>
@@ -110,6 +117,8 @@
   <url><loc>https://mago.carthage.software/main/fr/tools/linter/rules</loc></url>
   <url><loc>https://mago.carthage.software/main/fr/tools/linter/usage</loc></url>
   <url><loc>https://mago.carthage.software/main/fr/tools/overview</loc></url>
+  <url><loc>https://mago.carthage.software/main/fr/tools/twig-linter</loc></url>
+  <url><loc>https://mago.carthage.software/main/fr/tools/twig-linter/rules</loc></url>
   <url><loc>https://mago.carthage.software/main/zh/</loc></url>
   <url><loc>https://mago.carthage.software/main/zh/benchmarks</loc></url>
   <url><loc>https://mago.carthage.software/main/zh/contributing</loc></url>
@@ -129,6 +138,7 @@
   <url><loc>https://mago.carthage.software/main/zh/guide/upgrading</loc></url>
   <url><loc>https://mago.carthage.software/main/zh/playground</loc></url>
   <url><loc>https://mago.carthage.software/main/zh/recipes/docker</loc></url>
+  <url><loc>https://mago.carthage.software/main/zh/recipes/drupal</loc></url>
   <url><loc>https://mago.carthage.software/main/zh/recipes/github-actions</loc></url>
   <url><loc>https://mago.carthage.software/main/zh/recipes/helix</loc></url>
   <url><loc>https://mago.carthage.software/main/zh/recipes/pre-commit-hooks</loc></url>
@@ -141,6 +151,7 @@
   <url><loc>https://mago.carthage.software/main/zh/tools/formatter/configuration-reference</loc></url>
   <url><loc>https://mago.carthage.software/main/zh/tools/formatter/format-ignore</loc></url>
   <url><loc>https://mago.carthage.software/main/zh/tools/formatter/overview</loc></url>
+  <url><loc>https://mago.carthage.software/main/zh/tools/formatter/twig</loc></url>
   <url><loc>https://mago.carthage.software/main/zh/tools/formatter/usage</loc></url>
   <url><loc>https://mago.carthage.software/main/zh/tools/guard/command-reference</loc></url>
   <url><loc>https://mago.carthage.software/main/zh/tools/guard/configuration-reference</loc></url>
@@ -153,4 +164,6 @@
   <url><loc>https://mago.carthage.software/main/zh/tools/linter/rules</loc></url>
   <url><loc>https://mago.carthage.software/main/zh/tools/linter/usage</loc></url>
   <url><loc>https://mago.carthage.software/main/zh/tools/overview</loc></url>
+  <url><loc>https://mago.carthage.software/main/zh/tools/twig-linter</loc></url>
+  <url><loc>https://mago.carthage.software/main/zh/tools/twig-linter/rules</loc></url>
 </urlset>

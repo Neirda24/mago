@@ -9,7 +9,7 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Guard configuration reference · Mago">
   <meta property="og:description" content="Every option Mago accepts under [guard].">
-  <meta property="og:url" content="https://mago.carthage.software/main/en/tools&#x2F;guard&#x2F;configuration-reference/">
+  <meta property="og:url" content="https://mago.carthage.software/main/en/tools/guard/configuration-reference/">
   <meta property="og:image" content="https://mago.carthage.software/main/_assets/img/banner.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -20,24 +20,24 @@
   <meta name="twitter:image" content="https://mago.carthage.software/main/_assets/img/banner.png">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
-  <link rel="icon" type="image/png" sizes="32x32" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/img/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/img/favicon-16x16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/img/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../../../../main/_assets/img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../../../../../main/_assets/img/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../../../../main/_assets/img/apple-touch-icon.png">
   
-  <link rel="preload" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/fonts/IBMPlexSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/fonts/IBMPlexSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/fonts/IBMPlexMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/css/reset.css">
-  <link rel="stylesheet" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/css/base.css">
-  <link rel="stylesheet" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/css/typography.css">
-  <link rel="stylesheet" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/css/layout.css">
-  <link rel="stylesheet" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/css/components.css">
-  <link rel="stylesheet" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/css/code.css">
+  <link rel="preload" href="../../../../../main/_assets/fonts/IBMPlexSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../../../../main/_assets/fonts/IBMPlexSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../../../../main/_assets/fonts/IBMPlexMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../../../main/_assets/css/reset.css">
+  <link rel="stylesheet" href="../../../../../main/_assets/css/base.css">
+  <link rel="stylesheet" href="../../../../../main/_assets/css/typography.css">
+  <link rel="stylesheet" href="../../../../../main/_assets/css/layout.css">
+  <link rel="stylesheet" href="../../../../../main/_assets/css/components.css">
+  <link rel="stylesheet" href="../../../../../main/_assets/css/code.css">
   
   
   
   <style>:root { --accent: #3c8d58; }</style>
-  <link rel="canonical" href="https://mago.carthage.software/main/en/tools&#x2F;guard&#x2F;configuration-reference/">
+  <link rel="canonical" href="https://mago.carthage.software/main/en/tools/guard/configuration-reference/">
   <script>
     (() => {
       try {
@@ -52,8 +52,8 @@
 <body>
   <header class="site-header">
   <div class="header-start">
-    <a class="brand" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/en/">
-      <img class="brand__mark" src="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/img/favicon-32x32.png" alt="" width="22" height="22">
+    <a class="brand" href="../../../../../main/en/">
+      <img class="brand__mark" src="../../../../../main/_assets/img/favicon-32x32.png" alt="" width="22" height="22">
       <span class="brand__name">Mago</span>
       <span class="brand__divider">/</span>
       <span class="brand__tag">PHP toolchain</span>
@@ -66,15 +66,15 @@
         <circle cx="7" cy="7" r="4.5"/>
         <path d="M10.5 10.5 14 14"/>
       </svg>
-      <span class="search-trigger__hint">Press &#x2F; to search</span>
+      <span class="search-trigger__hint">Press / to search</span>
     </button>
   </div>
 
   <div class="header-end">
     <nav class="header-nav" aria-label="Primary">
-      <a class="header-link" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/en/guide/getting-started">Guide</a>
-      <a class="header-link" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/en/faq">FAQ</a>
-      <a class="header-link" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/en/playground">Playground</a>
+      <a class="header-link" href="../../../../../main/en/guide/getting-started">Guide</a>
+      <a class="header-link" href="../../../../../main/en/faq">FAQ</a>
+      <a class="header-link" href="../../../../../main/en/playground">Playground</a>
       <a class="header-link" href="https://github.com/sponsors/azjezz" target="_blank" rel="noopener">Sponsor</a>
       <a class="header-icon" href="https://github.com/carthage-software/mago" target="_blank" rel="noopener" aria-label="GitHub repository" title="GitHub repository">
         <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" width="16" height="16">
@@ -92,8 +92,8 @@
   data-version-select
   data-current-version="main"
   data-current-lang="en"
-  data-logical-path="tools&#x2F;guard&#x2F;configuration-reference"
-  data-path-to-root="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;"
+  data-logical-path="tools/guard/configuration-reference"
+  data-path-to-root="../../../../../"
 >
   <summary>
     <span class="plate__sigil">v</span>
@@ -173,7 +173,7 @@
       
       <li>
         <a href="../../../../../main/en/guide/getting-started">
-          <span>Getting Started</span>
+          <span>Getting started</span>
         </a>
       </li>
       
@@ -459,6 +459,54 @@
       
     </details>
     
+    <details class="sidebar-subsection">
+      <summary class="sidebar-subsection__heading">
+        <span class="sidebar-subsection__title">Twig Formatter</span>
+        <span class="sidebar-subsection__chev" aria-hidden="true">+</span>
+      </summary>
+
+      
+      <ul class="sidebar-section__items sidebar-subsection__items">
+        
+        <li>
+          <a href="../../../../../main/en/tools/formatter/twig">
+            <span>Twig formatter</span>
+          </a>
+        </li>
+        
+      </ul>
+      
+
+      
+    </details>
+    
+    <details class="sidebar-subsection">
+      <summary class="sidebar-subsection__heading">
+        <span class="sidebar-subsection__title">Twig Linter</span>
+        <span class="sidebar-subsection__chev" aria-hidden="true">+</span>
+      </summary>
+
+      
+      <ul class="sidebar-section__items sidebar-subsection__items">
+        
+        <li>
+          <a href="../../../../../main/en/tools/twig-linter">
+            <span>Twig linter</span>
+          </a>
+        </li>
+        
+        <li>
+          <a href="../../../../../main/en/tools/twig-linter/rules">
+            <span>Rules</span>
+          </a>
+        </li>
+        
+      </ul>
+      
+
+      
+    </details>
+    
   </details>
   
   <details class="sidebar-section">
@@ -589,6 +637,12 @@
         <li>
           <a href="../../../../../main/en/extensions/analyzer/return-types-and-callable-signatures">
             <span>Return types and callable signatures</span>
+          </a>
+        </li>
+        
+        <li>
+          <a href="../../../../../main/en/extensions/analyzer/throw-type-providers">
+            <span>Throw type providers</span>
           </a>
         </li>
         
@@ -742,6 +796,12 @@
         </a>
       </li>
       
+      <li>
+        <a href="../../../../../main/en/recipes/drupal">
+          <span>Drupal recipe</span>
+        </a>
+      </li>
+      
     </ul>
     
 
@@ -824,6 +884,7 @@ layering = [
     "CarthageSoftware\\UI",
     "CarthageSoftware\\Infrastructure",
 ]
+layering-reason = "Outer layers may depend on inner layers, never the reverse."
 
 [guard.perimeter.layers]
 core = ["@native", "Psl\\**"]
@@ -833,6 +894,7 @@ framework = ["Symfony\\**", "Doctrine\\**"]
 [[guard.perimeter.rules]]
 namespace = "CarthageSoftware\\Domain"
 permit = ["@layer:core"]
+reason = "Domain code may only use PHP built-ins and Psl."
 
 [[guard.perimeter.rules]]
 namespace = "CarthageSoftware\\Application"
@@ -848,6 +910,8 @@ permit = ["@all"]
 </code></pre>
 <h3 id="layering"><code>layering</code></h3>
 <p>An ordered list of namespaces, from the most independent core down to the outermost layer. Each layer can only depend on layers defined before it. A dependency that points to a layer further out triggers a violation.</p>
+<h3 id="layering-reason"><code>layering-reason</code></h3>
+<p>Optional human-readable explanation shown when a layering breach is reported.</p>
 <h3 id="layer-aliases">Layer aliases</h3>
 <p><code>[guard.perimeter.layers]</code> defines reusable groups of namespaces and paths, referenced from rules with <code>@layer:&lt;name&gt;</code>.</p>
 <h3 id="rules">Rules</h3>
@@ -855,6 +919,7 @@ permit = ["@all"]
 <ul>
 <li><code>namespace</code>: the namespace this rule applies to. Either a namespace ending in <code>\</code> or the special keyword <code>@global</code> for the global namespace.</li>
 <li><code>permit</code>: the dependencies that are allowed. Either a list of strings or a list of detailed objects.</li>
+<li><code>reason</code>: optional human-readable explanation shown in error messages.</li>
 </ul>
 <h4 id="permit-values"><code>permit</code> values</h4>
 <p><code>permit</code> accepts paths. A path can be a keyword, a namespace, a symbol, or a glob pattern.</p>
@@ -883,6 +948,7 @@ permit = [{ path = "@all", kinds = ["class-like"] }]
 dependency = "App\\Http\\Controllers\\Controller"
 allow-from = ["App\\Http\\Controllers\\"]
 kinds = ["class-like"]
+reason = "Controllers must stay in the HTTP layer."
 
 [[guard.perimeter.restrictions]]
 dependency = "Illuminate\\Foundation\\Bus\\Dispatchable"
@@ -893,6 +959,7 @@ deny-from = ["App\\"]
 <tr><td style="text-align: left"><code>allow-from</code></td><td style="text-align: left">Optional source namespace patterns. When non-empty, matching dependencies are only allowed from these namespaces.</td></tr>
 <tr><td style="text-align: left"><code>deny-from</code></td><td style="text-align: left">Optional source namespace patterns. Matching dependencies are forbidden from these namespaces.</td></tr>
 <tr><td style="text-align: left"><code>kinds</code></td><td style="text-align: left">Optional dependency-kind filter. Values: <code>class-like</code>, <code>function</code>, <code>constant</code>, <code>attribute</code>. An empty list applies to every kind.</td></tr>
+<tr><td style="text-align: left"><code>reason</code></td><td style="text-align: left">Optional human-readable explanation shown in error messages.</td></tr>
 </tbody></table>
 <p>Restrictions are evaluated before ordinary <code>permit</code> rules and layering, so a permit cannot override a restriction. If both <code>allow-from</code> and <code>deny-from</code> match, <code>deny-from</code> wins. Matching <code>allow-from</code> only satisfies the restriction; ordinary perimeter rules and layering must still allow the dependency when configured. A configuration containing only restrictions allows unrelated dependencies; restrictions do not create an implicit allowlist.</p>
 <h2 id="structural-guard">Structural guard</h2>
@@ -988,6 +1055,10 @@ must-implement = "@nothing"
     </li>
     
     <li class="doc-toc__item doc-toc__item--lvl3">
+      <a class="doc-toc__link" href="#layering-reason">layering-reason</a>
+    </li>
+    
+    <li class="doc-toc__item doc-toc__item--lvl3">
       <a class="doc-toc__link" href="#layer-aliases">Layer aliases</a>
     </li>
     
@@ -1036,11 +1107,11 @@ must-implement = "@nothing"
 
   
 
-  <script src="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/js/theme.js" defer></script>
-  <script src="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/js/search.js" defer></script>
-  <script src="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/js/anchors.js" defer></script>
-  <script src="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/js/versions.js" defer></script>
-  <script src="..&#x2F;..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/js/highlight.js" defer></script>
+  <script src="../../../../../main/_assets/js/theme.js" defer></script>
+  <script src="../../../../../main/_assets/js/search.js" defer></script>
+  <script src="../../../../../main/_assets/js/anchors.js" defer></script>
+  <script src="../../../../../main/_assets/js/versions.js" defer></script>
+  <script src="../../../../../main/_assets/js/highlight.js" defer></script>
   
   
   

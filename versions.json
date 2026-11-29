@@ -17,6 +17,7 @@
                 "extensions/analyzer/properties-and-initialization",
                 "extensions/analyzer/return-types-and-callable-signatures",
                 "extensions/analyzer/targeted-analysis-hooks",
+                "extensions/analyzer/throw-type-providers",
                 "extensions/analyzer/types-and-comparisons",
                 "extensions/architecture",
                 "extensions/configuration",
@@ -48,6 +49,7 @@
                 "guide/upgrading",
                 "playground",
                 "recipes/docker",
+                "recipes/drupal",
                 "recipes/github-actions",
                 "recipes/helix",
                 "recipes/pre-commit-hooks",
@@ -60,6 +62,7 @@
                 "tools/formatter/configuration-reference",
                 "tools/formatter/format-ignore",
                 "tools/formatter/overview",
+                "tools/formatter/twig",
                 "tools/formatter/usage",
                 "tools/guard/command-reference",
                 "tools/guard/configuration-reference",
@@ -71,7 +74,9 @@
                 "tools/linter/overview",
                 "tools/linter/rules",
                 "tools/linter/usage",
-                "tools/overview"
+                "tools/overview",
+                "tools/twig-linter",
+                "tools/twig-linter/rules"
             ]
         }
     ]

@@ -9,7 +9,7 @@
   <meta property="og:type" content="website">
   <meta property="og:title" content="Inspecting the CST · Mago">
   <meta property="og:description" content="The mago cst command for poking at the parser output. A debugging tool, not part of the regular workflow.">
-  <meta property="og:url" content="https://mago.carthage.software/main/en/guide&#x2F;inspecting-the-cst/">
+  <meta property="og:url" content="https://mago.carthage.software/main/en/guide/inspecting-the-cst/">
   <meta property="og:image" content="https://mago.carthage.software/main/_assets/img/banner.png">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -20,24 +20,24 @@
   <meta name="twitter:image" content="https://mago.carthage.software/main/_assets/img/banner.png">
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
   <meta name="theme-color" content="#0a0a0a" media="(prefers-color-scheme: dark)">
-  <link rel="icon" type="image/png" sizes="32x32" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/img/favicon-32x32.png">
-  <link rel="icon" type="image/png" sizes="16x16" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/img/favicon-16x16.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/img/apple-touch-icon.png">
+  <link rel="icon" type="image/png" sizes="32x32" href="../../../../main/_assets/img/favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="../../../../main/_assets/img/favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="../../../../main/_assets/img/apple-touch-icon.png">
   
-  <link rel="preload" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/fonts/IBMPlexSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/fonts/IBMPlexSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="preload" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/fonts/IBMPlexMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
-  <link rel="stylesheet" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/css/reset.css">
-  <link rel="stylesheet" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/css/base.css">
-  <link rel="stylesheet" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/css/typography.css">
-  <link rel="stylesheet" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/css/layout.css">
-  <link rel="stylesheet" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/css/components.css">
-  <link rel="stylesheet" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/css/code.css">
+  <link rel="preload" href="../../../../main/_assets/fonts/IBMPlexSerif-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../../../main/_assets/fonts/IBMPlexSans-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="../../../../main/_assets/fonts/IBMPlexMono-Regular.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="../../../../main/_assets/css/reset.css">
+  <link rel="stylesheet" href="../../../../main/_assets/css/base.css">
+  <link rel="stylesheet" href="../../../../main/_assets/css/typography.css">
+  <link rel="stylesheet" href="../../../../main/_assets/css/layout.css">
+  <link rel="stylesheet" href="../../../../main/_assets/css/components.css">
+  <link rel="stylesheet" href="../../../../main/_assets/css/code.css">
   
   
   
   <style>:root { --accent: #3c8d58; }</style>
-  <link rel="canonical" href="https://mago.carthage.software/main/en/guide&#x2F;inspecting-the-cst/">
+  <link rel="canonical" href="https://mago.carthage.software/main/en/guide/inspecting-the-cst/">
   <script>
     (() => {
       try {
@@ -52,8 +52,8 @@
 <body>
   <header class="site-header">
   <div class="header-start">
-    <a class="brand" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/en/">
-      <img class="brand__mark" src="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/img/favicon-32x32.png" alt="" width="22" height="22">
+    <a class="brand" href="../../../../main/en/">
+      <img class="brand__mark" src="../../../../main/_assets/img/favicon-32x32.png" alt="" width="22" height="22">
       <span class="brand__name">Mago</span>
       <span class="brand__divider">/</span>
       <span class="brand__tag">PHP toolchain</span>
@@ -66,15 +66,15 @@
         <circle cx="7" cy="7" r="4.5"/>
         <path d="M10.5 10.5 14 14"/>
       </svg>
-      <span class="search-trigger__hint">Press &#x2F; to search</span>
+      <span class="search-trigger__hint">Press / to search</span>
     </button>
   </div>
 
   <div class="header-end">
     <nav class="header-nav" aria-label="Primary">
-      <a class="header-link" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/en/guide/getting-started">Guide</a>
-      <a class="header-link" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/en/faq">FAQ</a>
-      <a class="header-link" href="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/en/playground">Playground</a>
+      <a class="header-link" href="../../../../main/en/guide/getting-started">Guide</a>
+      <a class="header-link" href="../../../../main/en/faq">FAQ</a>
+      <a class="header-link" href="../../../../main/en/playground">Playground</a>
       <a class="header-link" href="https://github.com/sponsors/azjezz" target="_blank" rel="noopener">Sponsor</a>
       <a class="header-icon" href="https://github.com/carthage-software/mago" target="_blank" rel="noopener" aria-label="GitHub repository" title="GitHub repository">
         <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" width="16" height="16">
@@ -92,8 +92,8 @@
   data-version-select
   data-current-version="main"
   data-current-lang="en"
-  data-logical-path="guide&#x2F;inspecting-the-cst"
-  data-path-to-root="..&#x2F;..&#x2F;..&#x2F;..&#x2F;"
+  data-logical-path="guide/inspecting-the-cst"
+  data-path-to-root="../../../../"
 >
   <summary>
     <span class="plate__sigil">v</span>
@@ -173,7 +173,7 @@
       
       <li>
         <a href="../../../../main/en/guide/getting-started">
-          <span>Getting Started</span>
+          <span>Getting started</span>
         </a>
       </li>
       
@@ -459,6 +459,54 @@
       
     </details>
     
+    <details class="sidebar-subsection">
+      <summary class="sidebar-subsection__heading">
+        <span class="sidebar-subsection__title">Twig Formatter</span>
+        <span class="sidebar-subsection__chev" aria-hidden="true">+</span>
+      </summary>
+
+      
+      <ul class="sidebar-section__items sidebar-subsection__items">
+        
+        <li>
+          <a href="../../../../main/en/tools/formatter/twig">
+            <span>Twig formatter</span>
+          </a>
+        </li>
+        
+      </ul>
+      
+
+      
+    </details>
+    
+    <details class="sidebar-subsection">
+      <summary class="sidebar-subsection__heading">
+        <span class="sidebar-subsection__title">Twig Linter</span>
+        <span class="sidebar-subsection__chev" aria-hidden="true">+</span>
+      </summary>
+
+      
+      <ul class="sidebar-section__items sidebar-subsection__items">
+        
+        <li>
+          <a href="../../../../main/en/tools/twig-linter">
+            <span>Twig linter</span>
+          </a>
+        </li>
+        
+        <li>
+          <a href="../../../../main/en/tools/twig-linter/rules">
+            <span>Rules</span>
+          </a>
+        </li>
+        
+      </ul>
+      
+
+      
+    </details>
+    
   </details>
   
   <details class="sidebar-section">
@@ -589,6 +637,12 @@
         <li>
           <a href="../../../../main/en/extensions/analyzer/return-types-and-callable-signatures">
             <span>Return types and callable signatures</span>
+          </a>
+        </li>
+        
+        <li>
+          <a href="../../../../main/en/extensions/analyzer/throw-type-providers">
+            <span>Throw type providers</span>
           </a>
         </li>
         
@@ -742,6 +796,12 @@
         </a>
       </li>
       
+      <li>
+        <a href="../../../../main/en/recipes/drupal">
+          <span>Drupal recipe</span>
+        </a>
+      </li>
+      
     </ul>
     
 
@@ -812,7 +872,7 @@ echo 'Hello, World!';
 </code></pre>
 <h2 id="token-view">Token view</h2>
 <p><code>--tokens</code> prints the lexer's token stream instead. Useful for debugging low-level syntax issues.</p>
-<pre><code class="language-sh">mago ast example.php --tokens
+<pre><code class="language-sh">mago cst example.php --tokens
 </code></pre>
 <pre><code> Kind                      Value                                              Span
  ─────────────────────────────────────────────────────────────────────────────────────────────
@@ -825,8 +885,8 @@ echo 'Hello, World!';
  Whitespace                "\n"                                               [29..29]
 </code></pre>
 <h2 id="json-output">JSON output</h2>
-<p><code>--json</code> switches either view to pretty-printed JSON. Combine with <code>--tokens</code> for a token-stream JSON, or alone for the full AST.</p>
-<pre><code class="language-sh">mago ast example.php --json
+<p><code>--json</code> switches either view to pretty-printed JSON. Combine with <code>--tokens</code> for a token-stream JSON, or alone for the full CST.</p>
+<pre><code class="language-sh">mago cst example.php --json
 </code></pre>
 <pre><code class="language-json">{
     "error": null,
@@ -839,22 +899,22 @@ echo 'Hello, World!';
 }
 </code></pre>
 <h2 id="reference">Reference</h2>
-<pre><code class="language-sh">Usage: mago ast [OPTIONS] &lt;FILE&gt;
+<pre><code class="language-sh">Usage: mago cst [OPTIONS] &lt;FILE&gt;
 </code></pre>
 <table><thead><tr><th style="text-align: left">Argument</th><th style="text-align: left">Description</th></tr></thead><tbody>
 <tr><td style="text-align: left"><code>&lt;FILE&gt;</code></td><td style="text-align: left">The PHP file to inspect. Required.</td></tr>
 </tbody></table>
 <table><thead><tr><th style="text-align: left">Flag</th><th style="text-align: left">Description</th></tr></thead><tbody>
-<tr><td style="text-align: left"><code>--tokens</code></td><td style="text-align: left">Print the lexer's token stream instead of the parsed AST.</td></tr>
-<tr><td style="text-align: left"><code>--json</code></td><td style="text-align: left">Print the output (AST or token stream) as pretty-printed JSON.</td></tr>
-<tr><td style="text-align: left"><code>--names</code></td><td style="text-align: left">Run the name resolver on the parsed AST and print fully qualified names for every symbol. Cannot be combined with <code>--tokens</code>.</td></tr>
+<tr><td style="text-align: left"><code>--tokens</code></td><td style="text-align: left">Print the lexer's token stream instead of the parsed CST.</td></tr>
+<tr><td style="text-align: left"><code>--json</code></td><td style="text-align: left">Print the output (CST or token stream) as pretty-printed JSON.</td></tr>
+<tr><td style="text-align: left"><code>--names</code></td><td style="text-align: left">Run the name resolver on the parsed CST and print fully qualified names for every symbol. Cannot be combined with <code>--tokens</code>.</td></tr>
 <tr><td style="text-align: left"><code>-h</code>, <code>--help</code></td><td style="text-align: left">Print help and exit.</td></tr>
 </tbody></table>
-<p>Global flags must come before <code>ast</code>. See the <a href="../../../../main/en/fundamentals/command-line-interface">CLI overview</a> for the full list.</p>
+<p>Global flags must come before <code>cst</code>. See the <a href="../../../../main/en/fundamentals/command-line-interface">CLI overview</a> for the full list.</p>
 <h2 id="driving-the-parser-from-rust">Driving the parser from Rust</h2>
 <p>If you are building a tool in Rust and need a fast PHP parser, you can use Mago's crates directly:</p>
 <ul>
-<li><a href="https://crates.io/crates/mago-syntax"><code>mago-syntax</code></a>: the lexer, parser, AST node definitions, and helpers for walking the tree.</li>
+<li><a href="https://crates.io/crates/mago-syntax"><code>mago-syntax</code></a>: the lexer, parser, CST node definitions, and helpers for walking the tree.</li>
 <li><a href="https://crates.io/crates/mago-names"><code>mago-names</code></a>: name resolution, turning a local class name into its fully qualified form.</li>
 </ul>
 
@@ -913,11 +973,11 @@ echo 'Hello, World!';
 
   
 
-  <script src="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/js/theme.js" defer></script>
-  <script src="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/js/search.js" defer></script>
-  <script src="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/js/anchors.js" defer></script>
-  <script src="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/js/versions.js" defer></script>
-  <script src="..&#x2F;..&#x2F;..&#x2F;..&#x2F;main/_assets/js/highlight.js" defer></script>
+  <script src="../../../../main/_assets/js/theme.js" defer></script>
+  <script src="../../../../main/_assets/js/search.js" defer></script>
+  <script src="../../../../main/_assets/js/anchors.js" defer></script>
+  <script src="../../../../main/_assets/js/versions.js" defer></script>
+  <script src="../../../../main/_assets/js/highlight.js" defer></script>
   
   
   
