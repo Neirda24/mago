@@ -100,13 +100,40 @@ foreach ($call->arguments as $argument) {
 
 For analyzer providers, prefer the semantic `Invocation` supplied by the provider context. `CallExpression` is primarily useful to syntax-driven linter and analysis hooks.
 
-## Selecting one argument
+## Attributes
 
-`getArgument()` selects an argument as `Invocation::getArgument()` does: the unnamed argument at the index, otherwise the first named argument called one of the given names.
+`AttributeExpression` provides the same argument view over an attribute:
 
 ```php
-// f($a, $b) and f($a, b: $b)
-$b = $call->getArgument(1, 'b');
+$attribute = AttributeExpression::fromNode($source, $node);
+
+$attribute->getName($source);          // as written
+$attribute->getResolvedName($source);  // resolved against imports and namespace
+$attribute->hasArgumentList();         // `#[Foo]` is false, `#[Foo()]` is true
+$attribute->arguments;                 // list<CallArgument>, as for a call
+```
+
+A rule may target `NodeKind::Attribute` for one attribute, or `NodeKind::AttributeList` for everything written in one `#[...]` group:
+
+```php
+foreach (AttributeExpression::fromList($source, $node) as $attribute) {
+    // ...
+}
+```
+
+`fromNode()` throws when its input is not an attribute node or the retained node is missing the expected attribute structure; `fromList()` throws when its input is not an attribute-list node. PHP rejects unpacking and placeholders in an attribute, but the view reports what is written: an unpacked argument has `$unpacked` set, and a placeholder is skipped while the arguments after it keep their index.
+
+A linter rule receives the targeted subtree only, so `getParent()` on an attribute target may be `null`. To relate attributes to the declaration they decorate, target the declaration and pass its `AttributeList` children to `fromList()`.
+
+For analyzer plugins, prefer `AttributeMetadata` from the codebase metadata. `AttributeExpression` is primarily useful to syntax-driven linter and analysis hooks.
+
+## Selecting one argument
+
+Both views select an argument as `Invocation::getArgument()` does: the unnamed argument at the index, otherwise the first named argument called one of the given names.
+
+```php
+// #[IsGranted('ROLE_HR', subject: 'invoice')] and #[IsGranted(attribute: 'ROLE_HR')]
+$granted = $attribute->getArgument(0, 'attribute');
 ```
 
 The index is `CallArgument::$index`, the source order. PHP writes every positional argument before the named ones, so a named argument at the index is not returned for it: on `f($a, b: $b)`, `getArgument(1)` is `null` while `arguments[1]` is `b: $b`.

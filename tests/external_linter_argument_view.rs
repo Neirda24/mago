@@ -23,20 +23,40 @@ const SOURCE: &[u8] = br#"<?php
 
 namespace App;
 
-function report(array $rest): void
+use Acme\Security\IsGranted;
+
+final class Controller
 {
-    describe('first', 'second', subject: 'named');
-    describe('first', subject: 'named');
-    describe('first', target: 'renamed');
-    spread(...$rest);
+    #[IsGranted('ROLE_HR', subject: 'invoice', message: 'You need it')]
+    public function promote(): void {}
+
+    #[IsGranted(attribute: 'ROLE_ADMIN')]
+    public function demote(): void {}
+
+    #[Bare, Second('only')]
+    public function bare(): void {}
+
+    #[Parens()]
+    public function parens(): void {}
+
+    #[Placeholder(?, 'after')]
+    public function placeholder(): void {}
+
+    public function report(array $rest): void
+    {
+        describe('first', 'second', subject: 'named');
+        describe('first', subject: 'named');
+        describe('first', target: 'renamed');
+        spread(...$rest);
+    }
 }
 "#;
 
 /// Drives the real linter so the whole path — Rust snapshot, protocol, PHP views — is under test.
 #[test]
-fn external_linter_reads_call_arguments() -> Result<(), Box<dyn std::error::Error>> {
+fn external_linter_reads_attribute_and_call_arguments() -> Result<(), Box<dyn std::error::Error>> {
     let repository = Path::new(env!("CARGO_MANIFEST_DIR"));
-    if !common::php_sdk_is_available(repository, "the external linter call-argument test") {
+    if !common::php_sdk_is_available(repository, "the external linter argument-view test") {
         return Ok(());
     }
 
@@ -65,6 +85,24 @@ fn external_linter_reads_call_arguments() -> Result<(), Box<dyn std::error::Erro
     assert_eq!(
         messages,
         vec![
+            // One `#[...]` group of two: `fromList()` reads both, and `#[Bare]` is not `#[Bare()]`.
+            "attribute name=Bare resolved=App\\Bare parens=no count=0 [] first=- attribute=-".to_owned(),
+            // Written by name only: no unnamed argument at index 0, so the name decides.
+            "attribute name=IsGranted resolved=Acme\\Security\\IsGranted parens=yes count=1 \
+             [0:attribute='ROLE_ADMIN'] first=- attribute='ROLE_ADMIN'"
+                .to_owned(),
+            "attribute name=IsGranted resolved=Acme\\Security\\IsGranted parens=yes count=3 \
+             [0='ROLE_HR' 1:subject='invoice' 2:message='You need it'] first='ROLE_HR' attribute='ROLE_HR'"
+                .to_owned(),
+            // Parentheses without arguments: an argument list, and nothing in it.
+            "attribute name=Parens resolved=App\\Parens parens=yes count=0 [] first=- attribute=-".to_owned(),
+            // A placeholder is a semantic error in an attribute, but it keeps its index.
+            "attribute name=Placeholder resolved=App\\Placeholder parens=yes count=1 [1='after'] first=- \
+             attribute=-"
+                .to_owned(),
+            "attribute name=Second resolved=App\\Second parens=yes count=1 [0='only'] first='only' \
+             attribute='only'"
+                .to_owned(),
             // A named argument at the asked index is not returned for that index.
             "call name=describe count=2 [0='first' 1:subject='named'] first='first' second=- subject='named'"
                 .to_owned(),
