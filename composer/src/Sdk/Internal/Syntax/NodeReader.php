@@ -21,7 +21,7 @@ use function str_starts_with;
 final class NodeReader
 {
     /**
-     * Reads an argument list into views, in source order.
+     * Reads an argument list into views; a placeholder holds no value, so it is skipped but keeps its index.
      *
      * @return list<CallArgument>
      */
