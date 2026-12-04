@@ -100,6 +100,48 @@ foreach ($call->arguments as $argument) {
 
 For analyzer providers, prefer the semantic `Invocation` supplied by the provider context. `CallExpression` is primarily useful to syntax-driven linter and analysis hooks.
 
+## Attributes
+
+`AttributeExpression` provides the same argument view over an attribute:
+
+```php
+$attribute = AttributeExpression::fromNode($source, $node);
+
+$attribute->getName($source);          // as written
+$attribute->getResolvedName($source);  // resolved against imports and namespace
+$attribute->hasArgumentList();         // `#[Foo]` is false, `#[Foo()]` is true
+$attribute->arguments;                 // list<CallArgument>, as for a call
+```
+
+A rule may target `NodeKind::Attribute` for one attribute, or `NodeKind::AttributeList` for everything written in one `#[...]` group:
+
+```php
+foreach (AttributeExpression::fromList($source, $node) as $attribute) {
+    // ...
+}
+```
+
+`fromNode()` throws when its input is not an attribute node; `fromList()` throws when its input is not an attribute-list node. PHP rejects unpacking in an attribute, so `$unpacked` is always `false` there.
+
+A linter rule receives the targeted subtree only, so `getParent()` on an attribute target may be `null`. To relate attributes to the declaration they decorate, target the declaration and pass its `AttributeList` children to `fromList()`.
+
+For analyzer plugins, prefer `AttributeMetadata` from the codebase metadata. `AttributeExpression` is primarily useful to syntax-driven linter and analysis hooks.
+
+## Selecting one argument
+
+Both views select an argument as `Invocation::getArgument()` does: the unnamed argument at the index, otherwise the first named argument called one of the given names.
+
+```php
+// #[IsGranted('ROLE_HR', subject: 'invoice')] and #[IsGranted(attribute: 'ROLE_HR')]
+$granted = $attribute->getArgument(0, 'attribute');
+```
+
+The index is `CallArgument::$index`, the source order. PHP writes every positional argument before the named ones, so a named argument at the index is not returned for it: on `f($a, b: $b)`, `getArgument(1)` is `null` while `arguments[1]` is `b: $b`.
+
+An unpacked argument keeps its own index: on `f(...$args)`, `getArgument(0)` is the spread, with `$unpacked` set, and `getArgument(1)` is `null` even though the spread may fill that parameter.
+
+Names are compared as written, without knowing what is called. A subclass or a later release can rename a parameter, and an argument written for it carries the new name, so pass every name the parameter is known by: `getArgument(1, 'subject', 'target')`. Mapping an argument to the parameter it binds needs the callee's signature, which analyzer plugins get from the codebase metadata and linter rules do not have.
+
 ## Generated node kinds
 
 `NodeKind` is generated from Mago's syntax model by `just regen-sdk-node-kinds`. Its string values are the wire names used by the matched Mago and SDK release. Compare enum cases rather than depending on raw strings across releases.
